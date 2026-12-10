@@ -1,0 +1,20 @@
+{
+  "name": "gmail-otp",
+  "version": "0.1.0",
+  "description": "Copy the latest OTP from your Gmail (last 5 minutes) to the clipboard.",
+  "keywords": ["otp", "gmail", "clipboard", "cli", "2fa"],
+  "license": "MIT",
+  "type": "module",
+  "bin": { "otp": "dist/cli.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
