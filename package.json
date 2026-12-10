@@ -1,13 +1,33 @@
 {
   "name": "gmail-otp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copy the latest OTP from your Gmail (last 5 minutes) to the clipboard.",
-  "keywords": ["otp", "gmail", "clipboard", "cli", "2fa"],
+  "keywords": [
+    "otp",
+    "gmail",
+    "clipboard",
+    "cli",
+    "2fa"
+  ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npty/gmail-otp.git"
+  },
+  "homepage": "https://github.com/npty/gmail-otp#readme",
+  "bugs": {
+    "url": "https://github.com/npty/gmail-otp/issues"
+  },
   "type": "module",
-  "bin": { "otp": "dist/cli.js" },
-  "files": ["dist"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "otp": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "build": "tsc",
     "test": "npm run build && node --test",
